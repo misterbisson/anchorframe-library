@@ -1,5 +1,5 @@
 +++
-title = "Canon 7sz"
+title = "Canon 7sZ"
 brand = "Canon"
 source = "https://en.wikipedia.org/wiki/Canon_7"
 formats = ["135"]
